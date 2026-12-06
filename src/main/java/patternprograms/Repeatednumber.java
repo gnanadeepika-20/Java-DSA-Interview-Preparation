@@ -1,4 +1,4 @@
-package org.example;
+package patternprograms;
 
 public class Repeatednumber {
     public static void main(String[] args){
